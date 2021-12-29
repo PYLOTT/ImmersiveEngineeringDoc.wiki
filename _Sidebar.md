@@ -1,3 +1,7 @@
+# Immersive Engineering Documentation
+
+## Table of content:
+
 Energy
 * [Introduction](https://github.com/PYLOTT/ImmersiveEngineeringDoc/wiki/Energy---Introduction)
 * Generators
@@ -6,7 +10,7 @@ Energy
 * Data
     * Block Temperature
 
-Machines
+Machines & Electrical Devices
 * Introduction
 * Production
     * Fluid Pump
