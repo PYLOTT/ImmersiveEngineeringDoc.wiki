@@ -1,5 +1,5 @@
 Energy
-* Introduction
+* [Introduction](https://github.com/PYLOTT/ImmersiveEngineeringDoc/wiki/Energy---Introduction)
 * Generators
     * Kinetic Dynamo
     * Thermoelectric Generator
