@@ -6,7 +6,7 @@ Energy
 * [Introduction](https://github.com/PYLOTT/ImmersiveEngineeringDoc/wiki/Energy---Introduction)
 * Generators
     * Kinetic Dynamo
-    * Thermoelectric Generator
+    * [Thermoelectric Generator](https://github.com/PYLOTT/ImmersiveEngineeringDoc/wiki/Energy---Thermoelectric-Generator)
 * Data
     * Block Temperature
 
