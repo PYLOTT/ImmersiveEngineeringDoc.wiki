@@ -10,7 +10,7 @@ Energy
 * Data
     * Block Temperature
 
-Machines
+Machines & Electrical Devices
 * Introduction
 * Production
     * Fluid Pump
