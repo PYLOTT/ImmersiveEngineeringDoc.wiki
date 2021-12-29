@@ -1,6 +1,6 @@
 # Thermoelectric Generator
 
-The Thermoelectric Generator is a power generation block that generates electricity by using the difference in temperature between two blocks. The maximum power it is capable of providing is limited to 250 F/t.
+The Thermoelectric Generator is a power generation block that generates electricity by using the difference in temperature between two blocks. The maximum power it is capable of providing is limited to 250 F/t. The greater the difference in temperature between the two block in pairs of temperature source, the more it produces.
 
 The power Output is calculated as such
 
