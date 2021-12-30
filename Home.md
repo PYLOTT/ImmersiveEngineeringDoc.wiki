@@ -17,4 +17,4 @@ Machines & Electrical Devices
     * Garden Cloche
 
 Blocks & Ressources
-* Ores
+* [Ores & Metals](https://github.com/PYLOTT/ImmersiveEngineeringDoc/wiki/Blocks-&-Ressources---Ores-&-Metals)
