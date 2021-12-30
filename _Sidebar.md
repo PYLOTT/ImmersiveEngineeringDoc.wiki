@@ -15,3 +15,6 @@ Machines & Electrical Devices
 * Production
     * Fluid Pump
     * Garden Cloche
+
+Blocks & Ressources
+* [Ores & Metals](https://github.com/PYLOTT/ImmersiveEngineeringDoc/wiki/Blocks-&-Ressources---Ores-&-Metals)
